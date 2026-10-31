@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Modul03" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.Modul03" parent="Base.Theme.Modul03" />
+
+    <!-- 1. Gaya Dasar: Teks berwarna hijau -->
+    <style name="GreenText" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">#00FF00</item>
+    </style>
+
+    <!-- 2. Warisan Gaya: Teks hijau dengan ukuran besar (22dp) -->
+    <style name="GreenText.Large">
+        <item name="android:textSize">22dp</item>
+    </style>
+
+</resources>
