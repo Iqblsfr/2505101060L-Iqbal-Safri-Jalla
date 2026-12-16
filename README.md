@@ -36,6 +36,10 @@ Repository ini berisi source code, dokumentasi, dan screenshot hasil praktikum M
 | 02 | [Layout Android](./pertemuan-02/) | [Folder](./Modul-02/) |
 | 03 | [Gaya dan Tema Android](./pertemuan-03/) | [Folder](./Modul-03/) |
 | 04 | [Activity Android](./pertemuan-04/) | [Folder](./Modul-04/) |
+| 05 | [Intent Android](./pertemuan-05/) | [Folder](./Modul-05/) |
+| 06 | [Fragment Android](./pertemuan-06/) | [Folder](./Modul-06/) |
+| 07 | [Database Android (SQLite)](./pertemuan-07/) | [Folder](./Modul-07/) |
+| 08 | [Web Service Android](./pertemuan-08/) | [Folder](./Modul-08/) |
 
 ## Cara Menjalankan Aplikasi
 
@@ -64,11 +68,27 @@ praktikum-mobile-programming/
 │   └── [source-code-dan-file-pendukung]
 ├── modul-03/
 │   ├── screenshots/
-│   │   └── ...
+│   │   └── ...etc
 │   └── [source-code-dan-file-pendukung]
 ├── modul-04/
 │   ├── screenshots/
-│   │   └── ...
+│   │   └── ...etc
+│   └── [source-code-dan-file-pendukung]
+├── modul-05/
+│   ├── screenshots/
+│   │   └── ...etc
+│   └── [source-code-dan-file-pendukung]
+├── modul-06/
+│   ├── screenshots/
+│   │   └── ...etc
+│   └── [source-code-dan-file-pendukung]
+├── modul-07/
+│   ├── screenshots/
+│   │   └── ...etc
+│   └── [source-code-dan-file-pendukung]
+├── modul-08/
+│   ├── screenshots/
+│   │   └── ...etc
 │   └── [source-code-dan-file-pendukung]
 │
 └── README.md
