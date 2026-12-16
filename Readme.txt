@@ -2,12 +2,13 @@
 
 ## Identitas Mahasiswa
 
-- Nama: [Iqbal Safri Jalla]
-- NIM: [2505101060L]
-- Kelas: [7A]
-- Program Studi: [Teknik Informatika]
-- Mata Kuliah: Mobile Programming
-- Tahun Akademik: [2026/2027]
+| Field | Keterangan |
+|:------------|:-----|
+| Nama | Iqbal Safri Jalla |
+| NIM | 2505101060L |
+| Prodi / Kelas | TIF / 7A |
+| Mata Kuliah | Mobile Programming |
+| Tahun Akademik | 2026/2027 |
 
 ## Deskripsi
 
@@ -15,19 +16,23 @@ Repository ini berisi source code, dokumentasi, dan screenshot hasil praktikum M
 
 ## Teknologi
 
-• Java/Kotlin
-• Android SDK
-• Android Studio
-• Android Emulator (Android USB Debugging)
+- Java/Kotlin
+- Android SDK
+- Android Studio
+- Android Emulator (Android USB Debugging)
 
 ## Daftar Praktikum
 
 | Pertemuan | Topik | Source Code dan Screenshot |
 |---|---|---|
-| 01 | [Arsitektur Android](./pertemuan-01/) | [Folder](./pertemuan-01/) |
-| 02 | [Layout Android](./pertemuan-02/) | [Folder](./pertemuan-02/) |
-| 03 | [Gaya dan Tema Android](./pertemuan-03/) | [Folder](./pertemuan-03/) |
-| 04 | [Activity Android](./pertemuan-04/) | [Folder](./pertemuan-04/) |
+| 01 | [Arsitektur Android](./pertemuan-01/) | [Folder](./Modul-01/) |
+| 02 | [Layout Android](./pertemuan-02/) | [Folder](./Modul-02/) |
+| 03 | [Gaya dan Tema Android](./pertemuan-03/) | [Folder](./Modul-03/) |
+| 04 | [Activity Android](./pertemuan-04/) | [Folder](./Modul-04/) |
+| 05 | [Intent Android](./pertemuan-05/) | [Folder](./Modul-05/) |
+| 06 | [Fragment Android](./pertemuan-06/) | [Folder](./Modul-06/) |
+| 07 | [Database Android (SQLite)](./pertemuan-07/) | [Folder](./Modul-07/) |
+| 08 | [Web Service Android](./pertemuan-08/) | [Folder](./Modul-08/) |
 
 ## Cara Menjalankan Aplikasi
 
@@ -41,6 +46,7 @@ Jika komputer menggunakan koneksi internet saat pertama kali membuka project, Gr
 
 ## Struktur Project
 
+```text
 praktikum-mobile-programming/
 │
 ├── modul-01/
@@ -55,14 +61,32 @@ praktikum-mobile-programming/
 │   └── [source-code-dan-file-pendukung]
 ├── modul-03/
 │   ├── screenshots/
-│   │   └── ...
+│   │   └── ...etc
 │   └── [source-code-dan-file-pendukung]
 ├── modul-04/
 │   ├── screenshots/
-│   │   └── ...
+│   │   └── ...etc
+│   └── [source-code-dan-file-pendukung]
+├── modul-05/
+│   ├── screenshots/
+│   │   └── ...etc
+│   └── [source-code-dan-file-pendukung]
+├── modul-06/
+│   ├── screenshots/
+│   │   └── ...etc
+│   └── [source-code-dan-file-pendukung]
+├── modul-07/
+│   ├── screenshots/
+│   │   └── ...etc
+│   └── [source-code-dan-file-pendukung]
+├── modul-08/
+│   ├── screenshots/
+│   │   └── ...etc
 │   └── [source-code-dan-file-pendukung]
 │
 └── README.md
+
+```
 
 ## Catatan
 
@@ -70,4 +94,4 @@ Project ini adalah source project yang dapat dibuka dan dibangun melalui Android
 
 ## Referensi
 
----
+!!!
