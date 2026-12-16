@@ -1,0 +1,27 @@
+# Folder cache Android Studio
+.idea/
+*.iml
+
+# Folder build
+build/
+app/build/
+*/build/
+
+# Gradle cache
+.gradle/
+local.properties
+
+# File arsip
+*.rar
+*.zip
+*.7z
+
+# File log
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
